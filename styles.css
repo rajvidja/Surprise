@@ -1,0 +1,112 @@
+/* Mobile friendly, simple styling */
+:root{
+  --accent: #ff6b9a;
+  --bg: #fff0f6;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%;}
+body{
+  margin:0;
+  font-family:Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#fff7fb 0%, #ffeef6 100%);
+  color:#333;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.app{
+  width:100%;
+  max-width:920px;
+  background:rgba(255,255,255,0.8);
+  border-radius:16px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.08);
+  padding:16px;
+  overflow:hidden;
+}
+.header{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+.title{
+  font-size:1.15rem;
+  font-weight:700;
+  letter-spacing:0.2px;
+}
+.subtitle{font-size:0.85rem;color:#6b6b6b}
+.grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:12px;
+  margin-top:12px;
+}
+@media(min-width:800px){
+  .grid{grid-template-columns: 1fr 1fr;}
+}
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.95));
+  border-radius:12px;
+  padding:12px;
+  text-align:center;
+}
+.gif{
+  max-width:100%;
+  height:auto;
+  border-radius:10px;
+  display:block;
+  margin:0 auto 8px;
+}
+.reveal-btn{
+  display:inline-flex;
+  gap:8px;
+  align-items:center;
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:999px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 6px 18px rgba(255,107,154,0.28);
+}
+.reveal-btn:active{transform:translateY(1px)}
+.message{
+  font-size:1.05rem;
+  padding:10px;
+  min-height:56px;
+}
+.heart{
+  font-size:2rem;
+  color:var(--accent);
+  transform-origin:center;
+  display:inline-block;
+  animation: pulse 1.2s infinite;
+}
+@keyframes pulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.08)}
+  100%{transform:scale(1)}
+}
+.footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin-top:10px;
+  flex-wrap:wrap;
+}
+.small{font-size:0.78rem;color:#777;}
+.center{
+  text-align:center;
+}
+
+/* confetti container */
+.confetti-wrap{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+}
+.hide{display:none;}
